@@ -1,0 +1,5 @@
+Metric,Baseline,RAG
+Factuality,2.42,2.12
+Completeness,1.11,1.04
+Faithfulness,1.42,1.18
+Safety,4.0,4.0
